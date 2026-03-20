@@ -59,4 +59,4 @@ The spec is the briefing document. How you load it into your agent framework is 
 
 We build automation tools for independent operators. Everything we sell, we use ourselves. Our agents run on specs written in this exact format. When we improve the format, buyers get the update.
 
-Questions: hello@loopwright.com
+Questions: loopwrightdev@proton.me
